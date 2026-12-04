@@ -1,0 +1,341 @@
+{
+  "voidPeriods": [
+    {
+      "id": "2027-01-01",
+      "start": "2027-01-01T06:27:00+03:00",
+      "end": "2027-01-01T13:16:00+03:00",
+      "title": null,
+      "nextSign": "Akrep",
+      "status": "published"
+    },
+    {
+      "id": "2027-01-03",
+      "start": "2027-01-03T16:33:00+03:00",
+      "end": "2027-01-03T23:57:00+03:00",
+      "title": null,
+      "nextSign": "Yay",
+      "status": "published"
+    },
+    {
+      "id": "2027-01-06",
+      "start": "2027-01-06T04:23:00+03:00",
+      "end": "2027-01-06T12:17:00+03:00",
+      "title": null,
+      "nextSign": "Oğlak",
+      "status": "published"
+    },
+    {
+      "id": "2027-01-08",
+      "start": "2027-01-08T08:11:00+03:00",
+      "end": "2027-01-09T01:11:00+03:00",
+      "title": null,
+      "nextSign": "Kova",
+      "status": "published"
+    },
+    {
+      "id": "2027-01-11",
+      "start": "2027-01-11T04:58:00+03:00",
+      "end": "2027-01-11T13:36:00+03:00",
+      "title": null,
+      "nextSign": "Balık",
+      "status": "published"
+    },
+    {
+      "id": "2027-01-13",
+      "start": "2027-01-13T10:32:00+03:00",
+      "end": "2027-01-14T00:13:00+03:00",
+      "title": null,
+      "nextSign": "Koç",
+      "status": "published"
+    },
+    {
+      "id": "2027-01-15",
+      "start": "2027-01-15T23:34:00+03:00",
+      "end": "2027-01-16T07:44:00+03:00",
+      "title": null,
+      "nextSign": "Boğa",
+      "status": "published"
+    },
+    {
+      "id": "2027-01-18",
+      "start": "2027-01-18T07:57:00+03:00",
+      "end": "2027-01-18T11:33:00+03:00",
+      "title": null,
+      "nextSign": "İkizler",
+      "status": "published"
+    },
+    {
+      "id": "2027-01-20",
+      "start": "2027-01-20T04:01:00+03:00",
+      "end": "2027-01-20T12:21:00+03:00",
+      "title": null,
+      "nextSign": "Yengeç",
+      "status": "published"
+    },
+    {
+      "id": "2027-01-21",
+      "start": "2027-01-21T03:45:00+03:00",
+      "end": "2027-01-22T11:45:00+03:00",
+      "title": null,
+      "nextSign": "Aslan",
+      "status": "published"
+    },
+    {
+      "id": "2027-01-24",
+      "start": "2027-01-24T02:33:00+03:00",
+      "end": "2027-01-24T11:45:00+03:00",
+      "title": null,
+      "nextSign": "Başak",
+      "status": "published"
+    },
+    {
+      "id": "2027-01-25",
+      "start": "2027-01-25T20:56:00+03:00",
+      "end": "2027-01-26T14:12:00+03:00",
+      "title": null,
+      "nextSign": "Terazi",
+      "status": "published"
+    },
+    {
+      "id": "2027-01-28",
+      "start": "2027-01-28T10:46:00+03:00",
+      "end": "2027-01-28T20:21:00+03:00",
+      "title": null,
+      "nextSign": "Akrep",
+      "status": "published"
+    },
+    {
+      "id": "2027-01-31",
+      "start": "2027-01-31T03:36:00+03:00",
+      "end": "2027-01-31T06:14:00+03:00",
+      "title": null,
+      "nextSign": "Yay",
+      "status": "published"
+    }
+  ],
+  "dailyNotes": [
+    {
+      "date": "2027-01-01",
+      "text": {
+        "tr": "Sabah 06:27 ile 13:16 arasında Ay Boşlukta; yılın ilk gününde yeni başlangıçlar ve kesin kararlar yerine sakin bir tempo, dinlenme ve rutinlerle ilgilenmek daha uygun görülür. 13:16 itibarıyla Ay Akrep burcuna geçiyor ve öğleden sonra daha yoğun, derin ve samimi bir hava öne çıkıyor. Yılın ilk gününde duygularına ve niyetlerine dürüstçe bakmak iyi gelebilir."
+      },
+      "status": "published"
+    },
+    {
+      "date": "2027-01-02",
+      "text": {
+        "tr": "Ay Akrep'te devam ediyor. Derin sohbetler, gizli kalan duygular ve dönüşüm teması gündemde; yüzeysel işlerden çok anlamlı şeylere yönelmek isteyebilirsin. Kıskançlık ya da kapanma eğilimi artarsa kendine sakin bir alan açmak yardımcı olur."
+      },
+      "status": "published"
+    },
+    {
+      "date": "2027-01-03",
+      "text": {
+        "tr": "Gün boyunca Ay Akrep'in yoğun ve odaklı havası sürüyor. Akşam 16:33 ile 23:57 arasında Ay Boşlukta; bu saatlerde yeni bir işe girişmek ya da önemli karar vermek yerine mevcut işleri toparlamak ve dinlenmek daha uygun görülür. Gece 23:57 itibarıyla Ay Yay burcuna geçiyor ve havaya ferahlık, merak ve umut karışıyor."
+      },
+      "status": "published"
+    },
+    {
+      "date": "2027-01-04",
+      "text": {
+        "tr": "Bugün Ay Yay'da. Merak, hareket ve geniş bakış öne çıkıyor; yeni bir şey öğrenmek, bir yere gitmek ya da ufkunu genişletmek iyi hissettirebilir. Fazla vaat vermemek ve ayrıntıları atlamamak günü dengede tutar."
+      },
+      "status": "published"
+    },
+    {
+      "date": "2027-01-05",
+      "text": {
+        "tr": "Ay Yay'da devam ediyor. Açık sözlülük, iyimserlik ve yeni planlar gündemde; konuşmalar samimi ama biraz iddialı olabilir. Söylediklerinin nasıl duyulacağını düşünmek ve yoruldukça kendine mola vermek iyi gelir."
+      },
+      "status": "published"
+    },
+    {
+      "date": "2027-01-06",
+      "text": {
+        "tr": "Sabah 04:23 ile 12:17 arasında Ay Boşlukta; güne yavaş başlamak, yeni işlere girişmek yerine rutinlerle ilgilenmek ve acele karar vermemek daha uygun görülür. 12:17 itibarıyla Ay Oğlak burcuna geçiyor ve öğleden sonra daha ciddi, planlı ve hedef odaklı bir hava öne çıkıyor. Sorumluluklar ve somut işler günün ikinci yarısında daha kolay ilerleyebilir."
+      },
+      "status": "published"
+    },
+    {
+      "date": "2027-01-07",
+      "text": {
+        "tr": "Bugün Ay Oğlak'ta. Disiplin, sorumluluk ve uzun vadeli hedefler gündemde; duygular daha ölçülü ve temkinli akıyor. Kendine fazla yüklenmemek ve dinlenmeye de yer bırakmak günü dengede tutar."
+      },
+      "status": "published"
+    },
+    {
+      "date": "2027-01-08",
+      "text": {
+        "tr": "Sabah Ay Oğlak'ın ciddi ve planlı havasıyla başlıyor. 08:11 ile 9 Ocak 01:11 arasında Ay Boşlukta; günün büyük bölümünde yeni başlangıçlar, önemli imzalar ya da büyük kararlar yerine mevcut işleri sürdürmek, tamamlamak ve dinlenmek daha uygun görülür. Gece yarısından sonra Ay Kova burcuna geçecek."
+      },
+      "status": "published"
+    },
+    {
+      "date": "2027-01-09",
+      "text": {
+        "tr": "Önceki günden gelen Ay Boşlukta dönemi gece 01:11 itibarıyla sona erdi ve Ay Kova burcuna geçti. Gün özgürlük, farklı fikirler ve sosyal bağlantılar temasıyla başlıyor; mesafeli, meraklı ve yenilikçi bir ruh hali olabilir. Duygulara biraz uzaktan bakmak mümkün, ama yakınlarına açık kalmak iyi gelir."
+      },
+      "status": "published"
+    },
+    {
+      "date": "2027-01-10",
+      "text": {
+        "tr": "Bugün Ay Kova'da. Arkadaşlar, topluluklar ve alışılmışın dışındaki fikirler ön plana çıkıyor; bir şeyi farklı bir açıdan görmek rahatlatabilir. Duygusal mesafe artarsa yakınlarına küçük bir mesajla ulaşmak iyi hissettirir."
+      },
+      "status": "published"
+    },
+    {
+      "date": "2027-01-11",
+      "text": {
+        "tr": "Sabah 04:58 ile 13:36 arasında Ay Boşlukta; zihin fikirlere ve planlara odaklıyken yeni bir şeye başlamak yerine sabırlı olmak ve dinlenmek daha uygun görülür. 13:36 itibarıyla Ay Balık burcuna geçiyor ve öğleden sonra gün yumuşak, hassas ve sezgisel bir havaya bürünüyor. Sanat, müzik ve sessiz vakit geçirmek günün ikinci yarısında iyi gelebilir."
+      },
+      "status": "published"
+    },
+    {
+      "date": "2027-01-12",
+      "text": {
+        "tr": "Bugün Ay Balık'ta. Duygular yumuşak ve geçirgen; çevrenin havasını kolay hissetmek ve biraz dalgın olmak mümkün. Müzik, sanat ve sessizlik iyi gelebilir, sınırlarını korumak da önemli."
+      },
+      "status": "published"
+    },
+    {
+      "date": "2027-01-13",
+      "text": {
+        "tr": "Sabah Ay Balık'ın yumuşak ve hassas havasıyla başlıyor. 10:32 ile 14 Ocak 00:13 arasında Ay Boşlukta; öğleden sonra ve akşam yeni başlangıçlar yerine sakin kalmak, duygulara alan tanımak ve mevcut işleri sürdürmek daha uygun görülür. Gece yarısından sonra Ay Koç burcuna geçecek."
+      },
+      "status": "published"
+    },
+    {
+      "date": "2027-01-14",
+      "text": {
+        "tr": "Önceki günden gelen Ay Boşlukta dönemi gece 00:13 itibarıyla sona erdi ve Ay Koç burcuna geçti. Enerji yükseliyor, doğrudan konuşmak ve harekete geçmek ön planda; sabır düşük olabilir. Acele kararlar yerine enerjiyi işe yarar bir yöne vermek günü verimli kılar."
+      },
+      "status": "published"
+    },
+    {
+      "date": "2027-01-15",
+      "text": {
+        "tr": "Gün boyunca Ay Koç'un hızlı ve girişken enerjisi hakim. Akşam 23:34 ile 16 Ocak 07:44 arasında Ay Boşlukta; geceyi yeni bir şey başlatmak yerine dinlenmeye ayırmak daha uygun görülür. Sabaha doğru Ay Boğa burcuna geçecek."
+      },
+      "status": "published"
+    },
+    {
+      "date": "2027-01-16",
+      "text": {
+        "tr": "Gecenin ilk saatleri Ay Boşlukta'ydı; bu dönem sabah 07:44 itibarıyla sona erdi ve Ay Boğa burcuna geçti. Gün yavaş, sakin ve konforlu bir tonla ilerliyor; beden ve duyular ön plana çıkıyor. Güvenli rutinler, güzel bir yemek ve somut işler iyi hissettirir, değişime direnç artabilir."
+      },
+      "status": "published"
+    },
+    {
+      "date": "2027-01-17",
+      "text": {
+        "tr": "Bugün Ay Boğa'da. Yavaşlamak, doğayla ve bedenle bağ kurmak iyi hissettiriyor; güvenli, tanıdık şeyler gün boyu rahatlatıcı olabilir. Aceleyle karar vermek yerine kendine zaman tanımak günü kolaylaştırır."
+      },
+      "status": "published"
+    },
+    {
+      "date": "2027-01-18",
+      "text": {
+        "tr": "Sabah 07:57 ile 11:33 arasında Ay Boşlukta; güne yavaş başlamak, yeni işlere girişmek yerine rutinlerle ilgilenmek daha uygun görülür. 11:33 itibarıyla Ay İkizler burcuna geçiyor ve öğleden sonra hafif, meraklı ve konuşkan bir hava öne çıkıyor. Yazışmalar, kısa görüşmeler ve öğrenme isteği gün ilerledikçe artabilir."
+      },
+      "status": "published"
+    },
+    {
+      "date": "2027-01-19",
+      "text": {
+        "tr": "Ay İkizler'de devam ediyor. Zihin hızlı, dil tez; mesajlar, kısa yazışmalar ve yeni bilgiler akıyor. Dikkat kolay dağılabilir, birkaç işe odaklanmak ve gün içinde kısa molalar vermek iyi gelir."
+      },
+      "status": "published"
+    },
+    {
+      "date": "2027-01-20",
+      "text": {
+        "tr": "Sabah 04:01 ile 12:21 arasında Ay Boşlukta; zihin hızlı çalışsa da yeni bir şeye başlamak ya da kesin karar vermek yerine sabırlı olmak daha uygun görülür. 12:21 itibarıyla Ay Yengeç burcuna geçiyor ve öğleden sonra duygular derinleşiyor, ev, aile ve yakın bağlar ön plana çıkıyor. Sıcak bir ortam ve sevdiklerinle zaman geçirmek iyi gelir."
+      },
+      "status": "published"
+    },
+    {
+      "date": "2027-01-21",
+      "text": {
+        "tr": "Bugün Ay Yengeç burcunda ama günün büyük bölümünde Boşlukta: dönem 03:45 ile 22 Ocak 11:45 arasında sürüyor. Yeni başlangıçlar ve önemli kararlar için zamanlama ideal değil; evde dinlenmek, sevdiklerinle zaman geçirmek ve duyguları sakince toparlamak daha uygun hissettirebilir. Yengeç'in duygusal ve korunaklı havası gün boyunca öne çıkıyor."
+      },
+      "status": "published"
+    },
+    {
+      "date": "2027-01-22",
+      "text": {
+        "tr": "Sabah saatlerinde Ay hâlâ Yengeç burcunda ve Boşlukta; bu dönem 11:45 itibarıyla sona eriyor. O saate kadar yeni bir şeye başlamak yerine sakin kalmak, kendine ve yakınlarına vakit ayırmak daha uygun görülür. 11:45 itibarıyla Ay Aslan burcuna geçiyor, hava ısınıyor; sıcak, canlı ve kendini ifade etme isteği öne çıkıyor, eğlenmek ve yaratıcı bir şey yapmak iyi hissettirebilir."
+      },
+      "status": "published"
+    },
+    {
+      "date": "2027-01-23",
+      "text": {
+        "tr": "Ay Aslan'da devam ediyor. Cömertlik, oyunculuk ve kalpten gelen bir neşe öne çıkıyor; yaratıcı işler ve sevdiklerinle paylaşılan sıcak anlar iyi hissettirir. Takdir bekleyişi artarsa kendi değerini içeriden hatırlamak rahatlatır."
+      },
+      "status": "published"
+    },
+    {
+      "date": "2027-01-24",
+      "text": {
+        "tr": "Sabah 02:33 ile 11:45 arasında Ay Boşlukta; günün erken saatlerinde yeni başlangıçlar yerine dinlenmek ve acele karar vermemek daha uygun görülür. 11:45 itibarıyla Ay Başak burcuna geçiyor ve öğleden sonra daha sakin, düzenli ve pratik bir hava öne çıkıyor; toparlamak, listeler yapmak ve küçük işleri bitirmek iyi hissettirebilir."
+      },
+      "status": "published"
+    },
+    {
+      "date": "2027-01-25",
+      "text": {
+        "tr": "Gün boyunca Ay Başak'ın düzenli ve ayrıntıcı havası hakim. Akşam 20:56 ile 26 Ocak 14:12 arasında Ay Boşlukta; geceyi yeni bir şey başlatmak yerine günü toparlayarak kapatmak daha uygun görülür. Mükemmeliyetçilik yorabilir, yeterince iyi olanı kabul etmek rahatlatır."
+      },
+      "status": "published"
+    },
+    {
+      "date": "2027-01-26",
+      "text": {
+        "tr": "Gün boyunca Ay Başak burcunda ve Boşlukta; bu dönem öğleden sonra 14:12 itibarıyla sona eriyor. O saate kadar yeni işlere girişmek yerine mevcut işleri sürdürmek ve toparlamak daha uygun görülür. 14:12 itibarıyla Ay Terazi burcuna geçiyor ve gün denge, uyum ve ilişkiler temasıyla yumuşuyor; nazik konuşmalar ve ortak planlar için daha uygun hissettirebilir."
+      },
+      "status": "published"
+    },
+    {
+      "date": "2027-01-27",
+      "text": {
+        "tr": "Bugün Ay Terazi'de. Güzellik, nezaket ve ortak karar verme isteği öne çıkıyor; ilişkilerde dengeyi arayış belirgin. Herkesi memnun etmeye çalışmak yorabilir, kendi tercihini de masaya koymak dengeyi korur."
+      },
+      "status": "published"
+    },
+    {
+      "date": "2027-01-28",
+      "text": {
+        "tr": "Sabah Ay Terazi'nin yumuşak ve dengeli havasıyla başlıyor. 10:46 ile 20:21 arasında Ay Boşlukta; öğleden sonra yeni bir şeye başlamak ya da önemli karar vermek yerine mevcut işleri sürdürmek ve dinlenmek daha uygun görülür. 20:21 itibarıyla Ay Akrep burcuna geçiyor ve akşam daha yoğun, derin ve samimi bir havaya bürünüyor."
+      },
+      "status": "published"
+    },
+    {
+      "date": "2027-01-29",
+      "text": {
+        "tr": "Bugün Ay Akrep'te. Derinlik, merak ve tutku öne çıkıyor; bir konunun özüne inmek ister, yüzeysel sohbetler sıkabilir. Güven duygusu önemli, kontrol ihtiyacı artarsa gevşemeye alan açmak yardımcı olur."
+      },
+      "status": "published"
+    },
+    {
+      "date": "2027-01-30",
+      "text": {
+        "tr": "Ay Akrep'te devam ediyor. Sezgiler keskin, duygular güçlü; ertelenmiş konuşmalar ve içe dönük düşünceler gündeme gelebilir. Kendini yoğunluğa kaptırmadan sakin bir ritim bulmak ve yakınlarınla açık konuşmak iyi gelir."
+      },
+      "status": "published"
+    },
+    {
+      "date": "2027-01-31",
+      "text": {
+        "tr": "Gece 03:36 ile 06:14 arasında Ay Boşlukta; bu saatleri dinlenerek geçirmek en uygunu. 06:14 itibarıyla Ay Yay burcuna geçiyor ve gün ferah, meraklı ve umutlu bir havayla başlıyor. Ayın son gününde yeni fikirler, plan yapma ve biraz hareket etmek iyi hissettirebilir."
+      },
+      "status": "published"
+    }
+  ],
+  "months": [
+    {
+      "month": "2027-01",
+      "status": "published"
+    }
+  ]
+}
