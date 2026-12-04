@@ -2,7 +2,7 @@
 
 Ay Boşlukta (Void of Course Moon) saatlerini gösteren, Türkçe, koyu temalı bir astroloji takvimi. Next.js, TypeScript ve Tailwind CSS ile geliştirildi.
 
-**Canlı site:** [CANLI SİTE LİNKİ]  
+**Canlı site:** [https://ay-boslukta-tr.vercel.app]  
 **Instagram:** [@aybosluktaTR](https://www.instagram.com/aybosluktaTR)
 
 > Bu depo, projenin herkese açık demo sürümüdür. Yalnızca Ocak 2027 örnek verisi içerir. Tam veri seti ve günlük yorumlar bu depoda yer almaz.
